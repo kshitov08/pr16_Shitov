@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../server/server.vcxproj" Id="880cb4d7-31a2-4b35-abf7-afce4c1dd5c8" />
+  <Project Path="raid_manager.vcxproj" Id="b7a85d03-cfcf-4c34-a90c-99bb718a691f" />
+</Solution>

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "raid_manager\\x64\\Debug\\raid_manager.obj",
+            "outputs": [
+                "raid_manager\\x64\\Debug\\raid_manager.cpp.obj.dt.module.json",
+                "raid_manager\\x64\\Debug\\raid_manager.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
